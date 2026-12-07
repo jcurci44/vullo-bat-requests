@@ -28,7 +28,7 @@
     if (!form.reportValidity()) return;
     const data = Object.fromEntries(new FormData(form));
     if (data.role === 'Player') data.player = data.requester;
-    subject = `[TEST] Bat request — ${data.player}`;
+    subject = `Vullo bat request — ${data.player}`;
     const summary = document.querySelector('#summary'); summary.replaceChildren();
     const lines = [];
     const submissionFields = document.querySelector('#submission-fields');
@@ -44,7 +44,7 @@
       input.value = data[key] || '';
       submissionFields.append(input);
     });
-    requestText = ['TEST BAT REQUEST', '', ...lines].join('\n');
+    requestText = lines.join('\n');
     status.textContent = ''; form.hidden = true; review.hidden = false;
     document.querySelector('#review-title').tabIndex = -1;
     document.querySelector('#review-title').focus();
