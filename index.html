@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex"><title>Vullo Requests | Chicago Cubs Player Development</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><div class="header-inner"><a class="brand" href="./"><img class="cubs-logo" src="https://www.mlbstatic.com/team-logos/team-cap-on-dark/112.svg" alt="Chicago Cubs"><span>PLAYER DEVELOPMENT<small>VULLO REQUESTS</small></span></a><div class="partner"><span class="brand-cross" aria-hidden="true">×</span><div class="vullo-logo-wrap"><img class="vullo-logo" src="https://cdn11.bigcommerce.com/s-ujluw5/images/stencil/original/vullo_bat_co_logo_bw_1451520009__03087.original.png" alt="Vullo Bat Company"></div></div><span class="test-badge">TEST VERSION</span></div></header>
+  <main>
+    <section class="card" aria-label="Bat request">
+    <form id="request-form">
+      <fieldset><legend><span>01</span> Player / Coach Information</legend><div class="grid">
+        <label>Your role<select name="role" required><option value="Player">Player</option><option value="Coach">Coach</option></select></label>
+        <label>Your name<input name="requester" autocomplete="name" required maxlength="100" placeholder="First and last name"></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@example.com"></label>
+        <label id="player-field" hidden>Player receiving bats<input name="player" disabled maxlength="100" placeholder="First and last name"></label>
+      </div></fieldset>
+      <fieldset><legend><span>02</span> Bat Specifications</legend><div class="grid">
+        <label class="wide">Same or New Model<select name="modelChoice" required><option value="">Select an option</option><option>Same Model</option><option>New Model</option></select></label>
+        <label>Length (inches)<select name="length" required><option value="">Select length</option><option>31</option><option>31.5</option><option>32</option><option>32.5</option><option>33</option><option>33.5</option><option>34</option><option>34.5</option><option>35</option></select></label>
+        <label>Quantity<input name="quantity" type="number" min="1" max="99" step="1" required placeholder="Number of bats"></label>
+        <label>How many do you have left?<input name="remaining" type="number" min="0" step="1" required placeholder="Number of bats remaining"></label>
+      </div></fieldset>
+      <fieldset><legend><span>03</span> Additional Notes</legend><div class="grid">
+        <label class="wide">Additional notes <span class="optional">(optional)</span><textarea name="notes" rows="2" maxlength="1500" placeholder="New specification request or other details"></textarea></label>
+      </div></fieldset>
+      <div class="form-footer"><span>Review before sending.</span><button class="primary" type="submit">Review request <span aria-hidden="true">→</span></button></div>
+    </form>
+    <section id="review" hidden aria-labelledby="review-title"><h3 id="review-title">Review your request</h3><dl id="summary"></dl><p id="submission-note" class="email-note">Preview only. Use sample details to try the form. Submissions are off.</p><p id="draft-status" role="status"></p><div class="actions"><button type="button" id="edit">Edit details</button><button type="button" id="copy">Copy request</button><form id="google-intake" method="post" hidden><div id="submission-fields"></div><input type="text" name="website" tabindex="-1" autocomplete="off" hidden><button type="submit" class="primary">Submit request</button></form></div></section>
+    </section>
+  </main><footer><span class="footer-brand">CHICAGO CUBS <b>×</b> VULLO BAT COMPANY</span><span>PLAYER DEVELOPMENT · TEST VERSION</span></footer><script src="config.js"></script><script src="app.js"></script>
+</body></html>
