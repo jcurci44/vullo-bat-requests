@@ -39,9 +39,9 @@
     event.preventDefault();
     if (!form.reportValidity()) return;
     const files = Array.from(photoInput?.files || []);
-    if (files.length > 3 || files.reduce((total, file) => total + file.size, 0) > photoLimit ||
+    if (files.length > 2 || files.reduce((total, file) => total + file.size, 0) > photoLimit ||
         files.some(file => !file.size || !/\.(?:jpe?g|png|webp|heic|heif)$/i.test(file.name))) {
-      photoInput.setCustomValidity('Choose up to three JPEG, PNG, WebP or HEIC photos totaling 8 MB or less.');
+      photoInput.setCustomValidity('Choose up to two JPEG, PNG, WebP or HEIC photos totaling 8 MB or less.');
       photoInput.reportValidity();
       return;
     }
