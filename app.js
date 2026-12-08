@@ -34,7 +34,7 @@
   role.addEventListener('change', syncPlayerField);
   syncPlayerField();
   let requestText = '', subject = '';
-  const fields = [['role','Requester role'],['requester','Requested by'],['email','Reply to'],['player','Player'],['modelChoice','Same or New Model'],['length','Length (inches)'],['quantity','Quantity'],['remaining','How many do you have left?'],['notes','Notes']];
+  const fields = [['role','Requester role'],['requester','Requested by'],['email','Reply to'],['phone','Phone Number'],['affiliate','Affiliate Location'],['player','Player'],['modelChoice','Same or New Model'],['length','Length (inches)'],['quantity','Quantity'],['remaining','How many do you have left?'],['notes','Notes']];
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
