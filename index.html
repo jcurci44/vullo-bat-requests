@@ -14,11 +14,13 @@
         <label>Your role<select name="role" required><option value="Player">Player</option><option value="Coach">Coach</option></select></label>
         <label>Your name<input name="requester" autocomplete="name" required maxlength="100" placeholder="First and last name"></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@example.com"></label>
+        <label>Phone Number <span class="optional">(optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
         <label id="player-field" hidden>Player receiving bats<input name="player" disabled maxlength="100" placeholder="First and last name"></label>
+        <label>Affiliate Location<select name="affiliate" required><option value="">Select an affiliate</option><option>Arizona</option><option>Myrtle Beach</option><option>South Bend</option><option>Knoxville</option><option>Iowa</option></select></label>
       </div></fieldset>
       <fieldset><legend><span>02</span> Bat Specifications</legend><div class="grid">
         <label class="wide">Same or New Model<select name="modelChoice" required><option value="">Select an option</option><option>Same Model</option><option>New Model</option></select></label>
-        <label>Length (inches)<select name="length" required><option value="">Select length</option><option>31</option><option>31.5</option><option>32</option><option>32.5</option><option>33</option><option>33.5</option><option>34</option><option>34.5</option><option>35</option></select></label>
+        <label>Length (inches)<select name="length" required><option value="">Select length</option><option>33</option><option>33.5</option><option>34</option><option>34.5</option><option>35</option></select></label>
         <label>Quantity<input name="quantity" type="number" min="1" max="99" step="1" required placeholder="Number of bats"></label>
         <label>How many do you have left?<input name="remaining" type="number" min="0" step="1" required placeholder="Number of bats remaining"></label>
       </div></fieldset>
@@ -26,11 +28,11 @@
         <label class="wide">Additional notes <span class="optional">(optional)</span><textarea name="notes" rows="2" maxlength="1500" placeholder="New specification request or other details"></textarea></label>
       </div></fieldset>
       <fieldset><legend><span>04</span> Bat Photos</legend><div class="grid">
-        <label class="wide">Add up to <strong style="font-weight: 900">TWO</strong> bat photos <span class="optional">(optional)</span><input id="bat-photos" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif" multiple aria-describedby="bat-photos-help"><small id="bat-photos-help">JPEG, PNG, WebP or HEIC. 8 MB total.</small></label>
+        <label class="wide">Add up to <strong style="font-weight: 900">TWO</strong> bat photos with Model &amp; MOI decal included <span class="optional">(optional)</span><input id="bat-photos" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif" multiple aria-describedby="bat-photos-help"><small id="bat-photos-help">JPEG, PNG, WebP or HEIC. 8 MB total.</small></label>
       </div></fieldset>
       <div class="form-footer"><span>Review before sending.</span><button class="primary" type="submit">Review request <span aria-hidden="true">→</span></button></div>
     </form>
     <section id="review" hidden aria-labelledby="review-title"><h3 id="review-title">Review your request</h3><dl id="summary"></dl><p id="submission-note" class="email-note">Submissions are temporarily unavailable. Please try again later.</p><p id="draft-status" role="status"></p><div class="actions"><button type="button" id="edit">Edit details</button><button type="button" id="copy">Copy request</button><form id="google-intake" method="post" hidden><div id="submission-fields"></div><input type="text" name="website" tabindex="-1" autocomplete="off" hidden><button type="submit" class="primary">Submit request</button></form></div></section>
     </section>
-  </main><footer><span class="footer-brand">CHICAGO CUBS <b>×</b> VULLO BAT COMPANY</span><span>PLAYER DEVELOPMENT</span></footer><script src="config.js?v=2"></script><script src="app.js?v=4"></script>
+  </main><footer><span class="footer-brand">CHICAGO CUBS <b>×</b> VULLO BAT COMPANY</span><span>PLAYER DEVELOPMENT</span></footer><script src="config.js?v=2"></script><script src="app.js?v=5"></script>
 </body></html>
